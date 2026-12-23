@@ -29,7 +29,7 @@ icon-512.svg  — App icon (512px)
 
 ### Claude API
 - Endpoint: `https://api.anthropic.com/v1/messages`
-- Model: `claude-haiku-4-5-20251001` (default), `claude-sonnet-4-20250514` (fallback when no API key — uses built-in)
+- Model: `claude-haiku-4-5-20251001` (default), `claude-sonnet-5-6` (fallback when no API key — uses built-in)
 - Headers: `x-api-key`, `anthropic-version: 2023-06-01`, `anthropic-dangerous-direct-browser-access: true`
 
 ### Grok API — Dual Endpoint
